@@ -5,7 +5,7 @@
 | QR 주소 | 현수막 | 지금 연결 |
 |---|---|---|
 | canaan-tkd.github.io/go/adult/ | 1번 성인 태권도 | 네이버 예약 · 성인부 상담 (items/8300707) |
-| canaan-tkd.github.io/go/women/ | 2번 여성 전용 왕초보반 | 네이버 예약 · 여성 전용 왕초보반 체험 (items/7827158) |
+| canaan-tkd.github.io/go/women/ | 2번 여성 전용 왕초보반 | 네이버 블로그 · 여성 전용 왕초보반 10주 과정 안내 글 (readmath/224504037087) |
 | canaan-tkd.github.io/go/kids/ | 3번 초등부 | 네이버 예약 · 초등부 체험 (items/8300618) |
 | canaan-tkd.github.io/go/combat/ | 4번 격투기부 | 카카오톡 오픈채팅 · 케이넌 격투기부 문의 |
 
